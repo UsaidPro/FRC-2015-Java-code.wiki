@@ -9,13 +9,13 @@ Currently I wouldn't try to use any of our code because it is currently under so
 * Stack totes
 * Collect totes from chute
 * Make stacks of six
-* Put recycling cont. on top
+* Put recycling cont. on top (Incomplete)
 
 ####What we can do currently
 * Stack totes
 * Collect totes from chute
-* make three stacks of six(sometimes alliance members can put on top)
+* make three stacks of six(sometimes alliance members can put on top) and a stack of four as well
 
 ####What is currently trying to be fixed
-* The code(We switched in the end from Labview to Java)
+* Convert working code in LabView to Java
 * Redesign robot slightly to put recycling cont. on top
