@@ -9,7 +9,8 @@
 >* Get Recycling Containers/'Steal' them from opposing alliance (**_Planned to be done along with Flywheels_**)
 
 >* Also, a 'tote stop' idea was proposed by (Josh?) to hold the totes maybe using the proposed flywheels. 
->* Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design
+
+>* Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design. Also, change motors, shorten the chain, changing grippers to hanging hooks
 
 >* Litter-throwing was also proposed as another way to get points
 
