@@ -4,9 +4,9 @@
 
 1. (3/16/15)
 
->* _Adding flywheels to stack totes easier_, do better autonomous, coopertition, and utilizing the landfill. We will fit them in the transportation by (just an idea right now) using a pin to fold-in and fold-out the flywheels. The wheels will be rubber-coated and will have actuators so we can hold the totes in place/'throw out' totes for coopertition. The flywheels _will be pneumatic_ because they are (according to build team) more reliable.
+>* _Adding flywheels to stack totes easier_, do better autonomous, coopertition, and utilizing the landfill. We will fit them in the transportation by (just an idea right now) using a pin to fold-in and fold-out the flywheels. The wheels will be rubber-coated and will have actuators so we can hold the totes in place/'throw out' totes for coopertition. The flywheels _will be pneumatic_ because they are (according to build team) more reliable. __*Planned to be worked on along with the Recycling Container Stealer*__
 
->* Get Recycling Containers/'Steal' them from opposing alliance
+>* Get Recycling Containers/'Steal' them from opposing alliance (**_Planned to be done along with Flywheels_**)
 
 >* Also, a 'tote stop' idea was proposed by (Josh?) to hold the totes maybe using the proposed flywheels. 
 >* Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design
