@@ -1,6 +1,7 @@
 ## Meeting Summaries
 **Italics are important for code team (decided by the one typing it, _can be edited by others who weren't present at the meeting_**
 
+[Link for the SCRUM Spreadsheet with Objectives](https://docs.google.com/a/mypisd.net/spreadsheets/d/1zp7cz7Mseiaa5bnkO1PizWXTQSNkOlLRWS12NY6bJdw/edit#gid=1741670553)
 
 1. (3/16/15)
 
