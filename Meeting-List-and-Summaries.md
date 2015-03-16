@@ -25,6 +25,6 @@
 
 >* Ideas for adding compatiblity for recycling containers (pneumatic arms, hooks on grippers, etc.). Ideas were based on what other teams did
 
->* Marketing Improvements - 'blue hair', buttons, better flag, improving the video displayed at the pit, hats, signs (stand fanfare)
+>* Marketing Improvements - 'blue hair', buttons, better flag, improving the video displayed at the pit, hats, signs (stand fanfare).
 
->* Improving the Pit - organization, presentation, etc.
+>* Improving the Pit - organization, presentation, etc. Have Scouting take pictures of other Pits (idea).
