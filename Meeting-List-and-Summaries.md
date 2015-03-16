@@ -1,0 +1,11 @@
+### Meeting Summaries
+#Italics are important for code team (decided by the one typing it, can be edited by others who weren't present at the meeting
+1. (3/16/15
+>*_Adding flywheels to stack totes easier_, do better autonomous, coopertition, and utilizing the landfill. We will fit them in the transportation by (just an idea right now) using a pin to fold-in and fold-out the flywheels. The wheels will be rubber-coated and will have actuators so we can hold the totes in place/'throw out' totes for coopertition. The flywheels _will be pneumatic_ because they are (according to build team) more reliable.
+>*Also, a 'tote stop' idea was proposed by (Josh?) to hold the totes maybe using the proposed flywheels. 
+>*Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design
+>*Litter-throwing was also proposed as another way to get points
+>*_Pushing another robot in autonomous to get all robots in the auto zone_
+>*_Getting yellow totes by pushing the recycling container using the flywheels (idea, not made) and getting yellow totes_
+>*New Meeting Organization Proposals (not gone into detail for some reason)
+>*Ideas for adding compatiblity for recycling containers (pneumatic arms, hooks on grippers, etc.). Ideas were based on what other teams did
