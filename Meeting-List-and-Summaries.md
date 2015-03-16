@@ -43,4 +43,4 @@
 
 >>* **Usaid** is put as leader for **Software** (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
 
->>* Jenna is put as leader for **Hats, Signs, and Mascot** (self-explanatory, 'fanfare')
+>>* **Jenna** is put as leader for **Hats, Signs, and Mascot** (self-explanatory, 'fanfare')
