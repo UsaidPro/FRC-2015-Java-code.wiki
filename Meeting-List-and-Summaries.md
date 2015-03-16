@@ -30,16 +30,16 @@
 
 >* New Meeting Organization Proposals: 
 
->>* Joseph is put as leader for **SCRUM Meetings** (SCRUM is the new meeting format we will follow)
+>>* **Joseph** is put as leader for **SCRUM Meetings** (SCRUM is the new meeting format we will follow)
 
->>* Oliver is put as leader for **Scouting** (_in charge_ of Scouting algorithms,forms, etc)
+>>* **Oliver** is put as leader for **Scouting** (_in charge_ of Scouting algorithms,forms, etc)
 
->>* James is put as leader for the **Pit** (layout, mapping, etc.)
+>>* **James** is put as leader for the **Pit** (layout, mapping, etc.)
 
->>* Josh is put as leader for **Video** (of Robot, Building, Community Outreach recording) and **Improving Video**
+>>* **Josh** is put as leader for **Improving Video** (of Robot, Building, Community Outreach recording)
 
->>* David is the leader for **Driving Station** (_you get your wish David_ - set up how the Driving Station will be laid out)
+>>* **David** is the leader for **Driving Station** (_you get your wish David_ - set up how the Driving Station will be laid out)
 
->>* Usaid is put as leader for **Software** (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
+>>* **Usaid** is put as leader for **Software** (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
 
 >>* Jenna is put as leader for **Hats, Signs, and Mascot** (self-explanatory, 'fanfare')
