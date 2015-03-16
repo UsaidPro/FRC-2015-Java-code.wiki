@@ -10,7 +10,7 @@
 
 >* Also, a 'tote stop' idea was proposed by (Josh?) to hold the totes maybe using the proposed flywheels. 
 
->* Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design. Also, change motors, shorten the chain, changing grippers to hanging hooks
+>* Weight reductions for these changes will be by cutting 1.5 lbs from the heavy metal holding the totes on the floor and changing gripper design. Also planning to cut weight by changing motors, shortening the chain, changing grippers to hanging hooks, rebuilding tote chute, replacing 1x2 beams with 1x1
 
 >* Litter-throwing was also proposed as another way to get points
 
