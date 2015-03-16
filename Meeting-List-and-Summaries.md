@@ -21,26 +21,25 @@
 
 >* _Getting yellow totes by pushing the recycling container using the flywheels (idea, not made) and getting yellow totes_
 
->* New Meeting Organization Proposals: 
-
->>* Joseph is put as leader for SCRUM Meetings (SCRUM is the new meeting format we will follow)
-
->>* Oliver is put as leader for Scouting (_in charge_ of Scouting algorithms,forms, etc)
-
->>* James is put as leader for the Pit (layout, mapping, etc.)
-
->>* Josh is put as leader for Video (of Robot, Building, Community Outreach recording)
-
->>* David is the leader for Driving Station (_you get your wish David_ - set up how the Driving Station will be laid out)
-
->>* Usaid is put as leader for Software (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
-
->>* Jenna is put as leader for Hats, Signs, and Mascot (self-explanatory, 'fanfare')
-
->>*
 
 >* Ideas for adding compatiblity for recycling containers (pneumatic arms, hooks on grippers, etc.). Ideas were based on what other teams did
 
 >* Marketing Improvements - 'blue hair', buttons, better flag, improving the video displayed at the pit, hats, signs (stand fanfare).
 
 >* Improving the Pit - organization, presentation, etc. Have Scouting take pictures of other Pits (idea).
+
+>* New Meeting Organization Proposals: 
+
+>>* Joseph is put as leader for **SCRUM Meetings** (SCRUM is the new meeting format we will follow)
+
+>>* Oliver is put as leader for **Scouting** (_in charge_ of Scouting algorithms,forms, etc)
+
+>>* James is put as leader for the **Pit** (layout, mapping, etc.)
+
+>>* Josh is put as leader for **Video** (of Robot, Building, Community Outreach recording) and **Improving Video**
+
+>>* David is the leader for **Driving Station** (_you get your wish David_ - set up how the Driving Station will be laid out)
+
+>>* Usaid is put as leader for **Software** (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
+
+>>* Jenna is put as leader for **Hats, Signs, and Mascot** (self-explanatory, 'fanfare')
