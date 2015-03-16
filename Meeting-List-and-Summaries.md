@@ -9,6 +9,8 @@
 
 >* Litter-throwing was also proposed as another way to get points
 
+>* Hour-by-hour schedule for Nationals was went over (2:00 - 5:30, Machine Shop and parts; 5:30 - 8:00 - Access to Robot)
+
 >* _Pushing another robot in autonomous to get all robots in the auto zone_
 
 >* _Getting yellow totes by pushing the recycling container using the flywheels (idea, not made) and getting yellow totes_
