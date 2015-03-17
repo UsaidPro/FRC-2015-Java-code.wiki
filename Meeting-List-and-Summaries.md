@@ -3,7 +3,7 @@
 
 [Link for the SCRUM Spreadsheet with Objectives](https://docs.google.com/a/mypisd.net/spreadsheets/d/1zp7cz7Mseiaa5bnkO1PizWXTQSNkOlLRWS12NY6bJdw/edit#gid=1741670553)
 
-1. (3/16/15)
+1. (3/16/15) - initially written by Usaid
 
 >* _Adding flywheels to stack totes easier_, do better autonomous, coopertition, and utilizing the landfill. We will fit them in the transportation by (just an idea right now) using a pin to fold-in and fold-out the flywheels. The wheels will be rubber-coated and will have actuators so we can hold the totes in place/'throw out' totes for coopertition. The flywheels _will be pneumatic_ because they are (according to build team) more reliable. __*Planned to be worked on along with the Recycling Container Stealer*__
 
