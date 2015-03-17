@@ -30,7 +30,7 @@
 
 >* Improving the Pit - organization, presentation, etc. Have Scouting take pictures of other Pits (idea).
 
->* New Meeting Organization Proposals: 
+>* New Meeting Organization Proposals (¨Leaders¨ are only for planning until competition): 
 
 >>* **Joseph** is put as leader for **SCRUM Meetings** (SCRUM is the new meeting format we will follow)
 
