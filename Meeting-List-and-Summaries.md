@@ -45,3 +45,11 @@
 >>* **Usaid** is put as leader for **Software** (_just keeping track_, not necessarily coding. Since, Oliver and David are not availiable . . . )
 
 >>* **Jenna** is put as leader for **Hats, Signs, and Mascot** (self-explanatory, 'fanfare')
+
+2. (3/17/15) - done by Usaid
+
+>* Robotics Scrum list was updated with frame, pneumatics, and electrical systems due today
+
+>* Building new chute and grippers for 3/18
+
+>* Priority objectives would get more people working on them
